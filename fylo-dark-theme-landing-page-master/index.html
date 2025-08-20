@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fylo Dark Theme</title>
+  <style>
+    :root {
+      --dark-blue: hsl(218, 28%, 13%);
+      --dark-blue2: hsl(216, 53%, 9%);
+      --box-bg: hsl(219, 30%, 18%);
+      --accent-cyan: hsl(176, 68%, 64%);
+      --white: #ffffff;
+      --text-light: hsl(0, 0%, 85%);
+      --max-width: 1200px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: var(--dark-blue);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    header, section, footer {
+      padding: 2rem 1rem;
+      max-width: var(--max-width);
+      margin: auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      margin-left: 1rem;
+      color: var(--text-light);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    h1, h2, h3 {
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 1em 2em;
+      background: var(--accent-cyan);
+      color: var(--dark-blue);
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: hsl(176, 68%, 70%);
+    }
+
+    .features {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      margin: 2rem 0;
+    }
+
+    .feature {
+      background-color: var(--box-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+    }
+
+    .testimonials {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .testimonial {
+      background-color: var(--box-bg);
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+
+    .cta {
+      background-color: var(--box-bg);
+      padding: 2rem;
+      text-align: center;
+      border-radius: 10px;
+      margin: 3rem 0;
+    }
+
+    footer {
+      background-color: var(--dark-blue2);
+      color: var(--text-light);
+      text-align: center;
+      padding: 3rem 1rem 1rem;
+    }
+
+    footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .attribution {
+      margin-top: 2rem;
+      font-size: 11px;
+    }
+
+    .attribution a {
+      color: var(--accent-cyan);
+    }
+
+    /* Responsive text */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <img src="images/logo.svg" alt="Fylo Logo" style="height: 40px;">
+      <div>
+      <div>
+        <a href="#">Features</a>
+        <a href="#">Team</a>
+        <a href="#">Sign In</a>
+      </div>
+    </nav>
+   <div class="hero">
+    <img src="./images/illustration-intro.png" width="50%">" 
+    <h1>All your files in one secure location, accessible anywhere.</h1>
+    <p>Fylo stores all your most important files in one secure location. Access them wherever you need, share and collaborate with friends, family, and co-workers.</p>
+    <a button>Get Started</a>
+  </header>
+
+  <section class="features">
+    <div class="feature">
+      <h3>Access your files, anywhere</h3>
+      <p>The ability to use a smartphone, tablet, or computer to access your account means your files follow you everywhere.</p>
+    </div>
+    <div class="feature">
+      <h3>Security you can trust</h3>
+      <p>2-factor authentication and user-controlled encryption are just a couple of the security features we use to help secure your files.</p>
+    </div>
+    <div class="feature">
+      <h3>Real-time collaboration</h3>
+      <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+    </div>
+    <div class="feature">
+      <h3>Store any type of file</h3>
+      <p>Whether you're sharing holiday photos or work documents, Fylo has you covered allowing all file types to be securely stored and shared.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Stay productive, wherever you are</h2>
+    <p>Never let location be an issue when accessing your files. Fylo has you covered for all of your file storage needs.</p>
+    <a href="#">See how Fylo works →</a>
+  </section>
+
+  <section class="testimonials">
+    <div class="testimonial">
+      <p>“Fylo has improved our team productivity by an order of magnitude.”</p>
+      <strong>Satish Patel</strong><br>
+      Founder & CEO, Huddle
+    </div>
+    <div class="testimonial">
+      <p>“Since making the switch, our team has become a well-oiled collaboration machine.”</p>
+      <strong>Bruce McKenzie</strong><br>
+      Founder & CEO, Huddle
+    </div>
+    <div class="testimonial">
+      <p>“We’re more connected and more productive than ever.”</p>
+      <strong>Iva Boyd</strong><br>
+      Founder & CEO, Huddle
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Get early access today</h2>
+    <p>It only takes a minute to sign up, and our free starter tier is extremely generous. If you have any questions, our support team would be happy to help you.</p>
+    <a href="#" class="btn">Get Started For Free</a>
+  </section>
+
+  <footer>
+    <p>Contact: +1-543-123-4567 | example@fylo.com</p>
+    <nav>
+      <a href="#">About Us</a>
+      <a href="#">Jobs</a>
+      <a href="#">Press</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </nav>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name</a>.
+    </p>
+  </footer>
+
+</body>
+</html>
